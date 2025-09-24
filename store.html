@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARARAT Sketch Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background-color: #34495e;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .btn {
+            background-color: #e74c3c;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Store Section */
+        .store {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .store h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            color: #2c3e50;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .product {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .product-title {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+        }
+
+        .product-price {
+            font-size: 1.2rem;
+            color: #e74c3c;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .add-to-cart {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">ARARAT Sketch Store</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#store">Store</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to Our Sketch Store</h1>
+        <p>Discover unique architecture sketches and designs. Each piece is crafted with creativity and precision.</p>
+        <a href="#store" class="btn">Shop Now</a>
+    </section>
+
+    <section class="store" id="store">
+        <h2>Our Sketches</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="img/Aesthetics.jpeg" alt="Aesthetics Sketch">
+                <div class="product-info">
+                    <div class="product-title">Aesthetics Sketch</div>
+                    <div class="product-price">$25.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/download (1).jpeg" alt="Download Sketch 1">
+                <div class="product-info">
+                    <div class="product-title">Modern Design Sketch</div>
+                    <div class="product-price">$30.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/download (2).jpeg" alt="Download Sketch 2">
+                <div class="product-info">
+                    <div class="product-title">Classic Architecture Sketch</div>
+                    <div class="product-price">$28.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145703.jpg" alt="IMG Sketch 1">
+                <div class="product-info">
+                    <div class="product-title">Detailed Blueprint Sketch</div>
+                    <div class="product-price">$35.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145718.jpg" alt="IMG Sketch 2">
+                <div class="product-info">
+                    <div class="product-title">Urban Sketch</div>
+                    <div class="product-price">$32.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145730.jpg" alt="IMG Sketch 3">
+                <div class="product-info">
+                    <div class="product-title">Minimalist Sketch</div>
+                    <div class="product-price">$27.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145751.jpg" alt="IMG Sketch 4">
+                <div class="product-info">
+                    <div class="product-title">Contemporary Sketch</div>
+                    <div class="product-price">$29.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145843.jpg" alt="IMG Sketch 5">
+                <div class="product-info">
+                    <div class="product-title">Vintage Sketch</div>
+                    <div class="product-price">$26.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145904.jpg" alt="IMG Sketch 6">
+                <div class="product-info">
+                    <div class="product-title">Futuristic Sketch</div>
+                    <div class="product-price">$33.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145923.jpg" alt="IMG Sketch 7">
+                <div class="product-info">
+                    <div class="product-title">Rustic Sketch</div>
+                    <div class="product-price">$24.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145937.jpg" alt="IMG Sketch 8">
+                <div class="product-info">
+                    <div class="product-title">Elegant Sketch</div>
+                    <div class="product-price">$31.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_145952.jpg" alt="IMG Sketch 9">
+                <div class="product-info">
+                    <div class="product-title">Bold Sketch</div>
+                    <div class="product-price">$28.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_150005.jpg" alt="IMG Sketch 10">
+                <div class="product-info">
+                    <div class="product-title">Artistic Sketch</div>
+                    <div class="product-price">$30.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_150009.jpg" alt="IMG Sketch 11">
+                <div class="product-info">
+                    <div class="product-title">Creative Sketch</div>
+                    <div class="product-price">$29.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_150024.jpg" alt="IMG Sketch 12">
+                <div class="product-info">
+                    <div class="product-title">Inspirational Sketch</div>
+                    <div class="product-price">$26.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/IMG_20241107_150041.jpg" alt="IMG Sketch 13">
+                <div class="product-info">
+                    <div class="product-title">Struggle Tattoo Sketch</div>
+                    <div class="product-price">$34.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product">
+                <img src="img/Tattoos for someone who is struggling.jpeg" alt="Tattoos for Struggling">
+                <div class="product-info">
+                    <div class="product-title">Tattoos for Struggling</div>
+                    <div class="product-price">$36.00</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2023 ARARAT Sketch Store. All rights reserved.</p>
+    </footer>
+</body>
